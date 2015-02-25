@@ -9,10 +9,6 @@
 npm install jquery-kpiwidgets
 ```
 
-## Widgets
-
-- NumTrendKPI
-
 ## Usage
 
 ```js
