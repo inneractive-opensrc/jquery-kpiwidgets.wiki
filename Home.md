@@ -24,6 +24,6 @@ var numTrend = $("#numAndTrendKPI").NumTrendKPI({
     <div id="numAndTrendKPI" class="kpi-item"></div>
 </div>
 ```
-### [Complete Documentation](https://www.npmjs.com/package/jquery-kpiwidgets)
+### [Complete Documentation](https://github.com/inneractive-opensrc/jquery-kpiwidgets/wiki/NumTrendKPI)
 
 ***
