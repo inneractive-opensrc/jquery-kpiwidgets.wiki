@@ -1,6 +1,3 @@
-# jquery-kpiwidgets
-
-
 <img src="https://raw.githubusercontent.com/inneractive-opensrc/jquery-kpiwidgets/master/readmeImages/numTrendKPI.png" />
 
 ## Installation
