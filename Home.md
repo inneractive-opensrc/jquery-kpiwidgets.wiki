@@ -1,3 +1,4 @@
+This page is used to document the configuration options and usage of jquery kpiwidgets
 ### NumTrendKPI
 ![NumTrendKPI](https://raw.githubusercontent.com/inneractive-opensrc/jquery-kpiwidgets/master/readmeImages/numTrendKPI.png)
 
